@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Waste Management System</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #101820;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1f2a38;
+      padding: 20px;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      background-color: #151d28;
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+      gap: 30px;
+      position: sticky;
+      top: 70px;
+      z-index: 999;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00bfff;
+    }
+    main {
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 60px;
+    }
+    section {
+      max-width: 1200px;
+      width: 100%;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      color: #00bfff;
+    }
+    .about, .features, .contact {
+      background-color: #1c1c1c;
+      padding: 30px;
+      border-radius: 12px;
+    }
+    .features ul {
+      margin-top: 15px;
+      padding-left: 20px;
+    }
+    .features ul li {
+      margin-bottom: 10px;
+    }
+    .dashboard {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .card {
+      background-color: #1f2a38;
+      border-radius: 12px;
+      padding: 20px;
+      width: 30%;
+      min-width: 260px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+    .card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    .info-label {
+      margin: 8px 0;
+      font-size: 1rem;
+      color: #cccccc;
+    }
+    .info-value {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .circle {
+      margin: 15px auto;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 8px solid #00bfff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1f2a38;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .dashboard {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Smart Waste Management System</header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="about" class="about">
+      <h2 class="section-title">About the Project</h2>
+      <p>
+        This Smart Waste Management System uses Internet of Things (IoT) and smart sensors to help monitor and manage waste bins efficiently. Each bin is equipped with sensors to detect fill level, moisture, and presence of metal. The dashboard gives a centralized view for easy and effective waste management.
+      </p>
+    </section><section id="features" class="features">
+  <h2 class="section-title">Key Features</h2>
+  <ul>
+    <li>Live monitoring of bin fill levels</li>
+    <li>Detection of wet waste using moisture sensors</li>
+    <li>Metal object detection for segregation</li>
+    <li>Visually appealing, mobile-responsive dashboard</li>
+    <li>Can be integrated with alert systems for timely disposal</li>
+  </ul>
+</section>
+
+<section id="dashboard">
+  <h2 class="section-title">Live Dashboard</h2>
+  <div class="dashboard">
+    <div class="card">
+      <h2>Bin 1</h2>
+      <div class="info-label">Moisture Level</div>
+      <div class="info-value" style="color: #00ff7f">40%</div>
+      <div class="info-label">Bin Fill Level</div>
+      <div class="circle">28%</div>
+    </div>
+
+    <div class="card">
+      <h2>Bin 2</h2>
+      <div class="info-label">Metal Detection</div>
+      <div class="info-value" style="color: #ff4c4c">NO</div>
+      <div class="info-label">Bin Fill Level</div>
+      <div class="circle">76%</div>
+    </div>
+
+    <div class="card">
+      <h2>Bin 3</h2>
+      <div class="info-label">Metal Detection</div>
+      <div class="info-value" style="color: #00ff7f">YES</div>
+      <div class="info-label">Bin Fill Level</div>
+      <div class="circle">32%</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact</h2>
+  <p>Email: support@smartwaste.com</p>
+  <p>Phone: +91 98765 43210</p>
+</section>
+
+  </main>  <footer>
+    &copy; 2025 Smart Waste Management | Developed using IoT & Sensors | All Rights Reserved
+  </footer>
+</body>
+</html>
